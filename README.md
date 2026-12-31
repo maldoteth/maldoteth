@@ -14,6 +14,6 @@
   </picture>
 </a></p>
 
-<p><a href="https://riftn.com/arcade"><img src="./assets/arcade.svg" width="33.33%" alt="Riftn Arcade"></a><a href="https://riftn.com/arcade/barca"><img src="./assets/barca.svg" width="33.33%" alt="Barca"></a><a href="https://lastchadstanding.com"><img src="./assets/last-chad-standing.svg" width="33.33%" alt="Last Chad Standing"></a></p>
+<p><a href="https://riftn.com/arcade"><img src="./assets/cover-arcade.svg" width="33.33%" alt="Riftn Arcade"></a><a href="https://riftn.com/arcade/barca"><img src="./assets/cover-barca.svg" width="33.33%" alt="Barca"></a><a href="https://lastchadstanding.com"><img src="./assets/cover-last-chad-standing.svg" width="33.33%" alt="Last Chad Standing"></a></p>
 
 [riftn.com](https://riftn.com) &nbsp;·&nbsp; [Arcade](https://riftn.com/arcade) &nbsp;·&nbsp; [X](https://x.com/maldoteth)
