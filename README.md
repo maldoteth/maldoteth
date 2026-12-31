@@ -1,18 +1,10 @@
-## A dev doing something
+<a href="https://riftn.com">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/rift-phone-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/rift-phone-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/rift-desktop-dark.svg">
+    <img src="./assets/rift-desktop-light.svg" width="100%" alt="mal.eth, building Riftn, the social network its users own. 53K contributions in 2026.">
+  </picture>
+</a>
 
-[![GitHub Commits Badge](https://ghcommits.com/api/badge/maldoteth.svg)](https://ghcommits.com/u/maldoteth)
-
-<!--
-**maldoteth/maldoteth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[riftn.com](https://riftn.com) &nbsp;·&nbsp; [Arcade](https://riftn.com/arcade) &nbsp;·&nbsp; [X](https://x.com/maldoteth)
