@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/rift-phone-dark.svg">
     <source media="(max-width: 600px)" srcset="./assets/rift-phone-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/rift-desktop-dark.svg">
-    <img src="./assets/rift-desktop-light.svg" width="100%" alt="mal.eth, one year of building Riftn. 53K contributions in 2026.">
+    <img src="./assets/rift-desktop-light.svg" width="100%" alt="mal.eth, years of building Riftn. 53K contributions in 2026.">
   </picture>
 </a></p>
 
